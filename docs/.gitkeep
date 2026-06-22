@@ -1,0 +1,2 @@
+Drop your PDF / DOCX / TXT / MD documents in this folder, then run:
+  npm run ingest -- ./docs

@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #060912;
+  background-image:
+    radial-gradient(1100px 600px at 12% -8%, rgba(245, 158, 11, 0.10), transparent 60%),
+    radial-gradient(900px 600px at 100% 0%, rgba(99, 102, 241, 0.08), transparent 55%);
+  background-attachment: fixed;
+}
+
+/* Thin, subtle scrollbars to match the dark theme. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2a3343 transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2a3343;
+  border-radius: 8px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #3a4658;
+}
+
+@keyframes pulse-dot {
+  0%, 80%, 100% { opacity: 0.25; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-2px); }
+}
+.typing-dot {
+  animation: pulse-dot 1.2s infinite ease-in-out both;
+}
+
+/* Soft glass surface used across panels. */
+.glass {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}

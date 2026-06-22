@@ -1,0 +1,43 @@
+{
+  "name": "doc-intelligence-rag",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Document Intelligence / RAG Q&A System — Google Gemini (answers + embeddings), with CLI and web UI",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"node src/server.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node src/server.js",
+    "server": "node src/server.js",
+    "ingest": "node src/cli.js ingest",
+    "ask": "node src/cli.js ask",
+    "stats": "node src/cli.js stats"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^2.9.0",
+    "express": "^5.2.1",
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^1.21.0",
+    "mammoth": "^1.12.0",
+    "multer": "^2.2.0",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.20",
+    "@tailwindcss/vite": "^4.3.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "concurrently": "^10.0.3",
+    "tailwindcss": "^4.3.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  }
+}
